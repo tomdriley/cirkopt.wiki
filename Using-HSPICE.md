@@ -24,4 +24,4 @@ Using: /CMC/tools/synopsys/hspice_vQ-2020.03/hspice/Q-2020.03/hspice/linux64/hsp
   Copyright (c) 1986 - 2020 by Synopsys, Inc. All Rights Reserved.
 ```
 
-For more information, you can access the documentation using the command `hspice -doc`, which will open the file `/CMC/tools/synopsys/hspice_vQ-2020.03/hspice/Q-2020.03/hspice/docs_help/home.pdf`
+For more information, you can access the documentation using the command `hspice -doc`, which will open the file `/CMC/tools/synopsys/hspice_vQ-2020.03/hspice/Q-2020.03/hspice/docs_help/home.pdf`. I found this pretty useless except as a list of files, but you can actually find the other documents it is listing in the folder `/CMC/tools/synopsys/hspice_vQ-2020.03/hspice/Q-2020.03/hspice/doc/`
