@@ -24,4 +24,4 @@ This is my preferred way of doing remote linux development. After downloading an
 
 # 5. Using HSPICE
 
-See [HSPICE Quick Start]()
+See [HSPICE Quick Start](https://github.com/thrile/cirkopt/wiki/Using-HSPICE)
