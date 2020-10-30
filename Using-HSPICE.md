@@ -1,10 +1,12 @@
 This page assumes you have full access to the linux servers and are already setup. For more information, see [getting started on linux](https://github.com/thrile/cirkopt/wiki/Getting-started-on-linux)
 
-To setup the environment to use HSPICE Q-2020.03 source the following script:
+To setup the environment to use HSPICE Q-2020.03 source the following script.
 
 ```
 source /CMC/scripts/synopsys.hspice.2020.03.csh
 ```
+
+I added this to my startup script (which didn't already exist), by running `echo "source /CMC/scripts/synopsys.hspice.2020.03.csh" > .cshrc`
 
 You can verify that it worked by verifying the HSPICE version:
 
@@ -21,3 +23,5 @@ Using: /CMC/tools/synopsys/hspice_vQ-2020.03/hspice/Q-2020.03/hspice/linux64/hsp
 
   Copyright (c) 1986 - 2020 by Synopsys, Inc. All Rights Reserved.
 ```
+
+For more information, you can access the documentation using the command `hspice -doc`, which will open the file `/CMC/tools/synopsys/hspice_vQ-2020.03/hspice/Q-2020.03/hspice/docs_help/home.pdf`
