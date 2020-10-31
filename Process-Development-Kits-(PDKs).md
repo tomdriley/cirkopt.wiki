@@ -1,0 +1,1 @@
+There are generic Synopsys libraries available at /CMC/kits/synopsys_generic_libraries
